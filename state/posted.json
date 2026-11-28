@@ -971,6 +971,26 @@
       "followers_at_post": 103,
       "posted_at": "2026-11-28T21:03+09:00",
       "slot": true
+    },
+    {
+      "date": "2026-11-29",
+      "id": "generated:x1122-1",
+      "category": "webmarketing",
+      "title": "HPの電話番号、スマホで押すとかかりますか",
+      "format": "reel",
+      "hook": "question",
+      "service": "web_consulting",
+      "goals": [
+        "reach",
+        "reels",
+        "followers",
+        "acquisition"
+      ],
+      "media_id": "18013266788779185",
+      "permalink": "https://www.instagram.com/reel/DgTSIf6B4wu/",
+      "followers_at_post": 103,
+      "posted_at": "2026-11-29T07:03+09:00",
+      "slot": true
     }
   ]
 }
