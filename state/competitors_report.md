@@ -1,25 +1,29 @@
-# 競合アカウントの比較（2026-11-29 時点・最近30投稿）
+# 競合アカウントの比較（2026-11-30 時点・最近30投稿）
 
 | アカウント | フォロワー | 週の投稿数 | 平均いいね | 平均コメント | 反応率 | リールの割合 | よく投稿する時刻 |
 |---|---:|---:|---:|---:|---:|---:|---|
-| @core_nakamatsuo | 6,711 | 2.0 | 122.9 | 0.8 | 1.84% | 0% | 6時・7時 |
-| @medicalclinicdesign | 3,716 | 6.5 | 34.3 | 0.0 | 0.92% | 47% | 20時・15時・16時 |
+| @core_nakamatsuo | 6,713 | 2.0 | 122.8 | 0.8 | 1.84% | 0% | 6時・7時 |
+| @medicalclinicdesign | 3,717 | 6.5 | 34.4 | 0.0 | 0.93% | 47% | 20時・15時・16時 |
 | @etanaconsul | 990 | 1.6 | 14.2 | 0.5 | 1.48% | 100% | 19時・20時・18時 |
-| @saori__sns | 1,634 | 0.9 | 10.3 | 0.3 | 0.64% | 70% | 21時・20時・19時 |
+| @saori__sns | 1,634 | 0.9 | 10.3 | 0.3 | 0.65% | 70% | 21時・20時・19時 |
 | @trcgp_for_doctors | 1,352 | 0.8 | 9.3 | 0.0 | 0.69% | 17% | 11時・12時・13時 |
 | @lets_nns | 1,878 | 1.3 | 10.1 | 0.0 | 0.54% | 13% | 20時・17時・19時 |
-| @aiko_nenne.soudan | 3,524 | 2.2 | 13.7 | 0.5 | 0.4% | 33% | 17時・12時・6時 |
+| @aiko_nenne.soudan | 3,525 | 2.2 | 13.7 | 0.5 | 0.4% | 33% | 17時・12時・6時 |
 | @nao.nao.yobotto | 2,746 | 3.2 | 11.9 | 0.0 | 0.43% | 33% | 20時・19時・18時 |
 | @groovetokyo.inc | 338 | 0.7 | 11.8 | 0.1 | 3.51% | 63% | 19時・18時・20時 |
 | @shikahiroba_com | 298 | 0.3 | 3.2 | 0.0 | 1.06% | 0% | 19時・20時・18時 |
-| @kenjiueda12 | 3,697 | 17.0 | 4.5 | 0.0 | 0.12% | 63% | 14時・21時・23時 |
+| @kenjiueda12 | 3,696 | 16.6 | 4.6 | 0.0 | 0.12% | 63% | 14時・21時・23時 |
 | @medical.assets | 92 | 0.3 | 4.1 | 0.0 | 4.49% | 47% | 18時・16時・17時 |
 | @dental_alphazeal | 486 | 0.9 | 2.7 | 0.1 | 0.58% | 0% | 13時・16時・17時 |
 | @gc_recruiting | 366 | 0.7 | 3.9 | 0.1 | 1.09% | 3% | 19時・18時・20時 |
 | @dio_recruit_info | 561 | 0.2 | 24.4 | 0.0 | 4.34% | 3% | 10時・11時・16時 |
-| @hirahiga_orthopedic_hospital | 1,495 | 2.6 | 70.7 | 4.0 | 5.0% | 77% | 18時・20時・17時 |
-| @toru_omodani | 4,395 | 3.4 | 79.4 | 0.3 | 1.81% | 43% | 18時・19時・20時 |
+| @hirahiga_orthopedic_hospital | 1,496 | 2.5 | 70.8 | 4.0 | 5.0% | 77% | 18時・20時・17時 |
+| @toru_omodani | 4,395 | 3.4 | 80.7 | 0.3 | 1.84% | 43% | 18時・19時・20時 |
 | @clinicsophia | 1,844 | 2.7 | 18.1 | 0.0 | 0.98% | 10% | 20時・21時・12時 |
+| @umehana_kai | 1,161 | 2.5 | 6.1 | 0.1 | 0.53% | 90% | 17時・16時・15時 |
+| @ds_kids_family_clinic | 1,320 | 2.4 | 11.8 | 0.1 | 0.9% | 7% | 12時・10時・9時 |
+| @mashiki.ent.clinic | 587 | 1.1 | 10.8 | 0.0 | 1.84% | 13% | 16時・10時・11時 |
+| @hns.clinic | 2,141 | 1.4 | 7.2 | 0.0 | 0.34% | 33% | 10時・12時・14時 |
 
 反応率 = 1投稿あたりの（いいね＋コメント）÷ フォロワー数。保存数・再生数は、他人のアカウントでは公開されていないため比べられません。
 
@@ -99,7 +103,7 @@
 - いいね43・コメント0（FEED）ディオクリニック新卒採用アカウントです😊 … https://www.instagram.com/p/Cy2Jf49h6D4/
 
 ## @hirahiga_orthopedic_hospital の反応が多かった投稿
-- いいね553・コメント54（REELS）. … https://www.instagram.com/reel/DetdgzhRjB3/
+- いいね554・コメント54（REELS）. … https://www.instagram.com/reel/DetdgzhRjB3/
 - いいね449・コメント15（REELS）. … https://www.instagram.com/reel/DdyPTxQzez_/
 - いいね197・コメント4（REELS）. … https://www.instagram.com/reel/DfHNfaoRqWm/
 
@@ -112,4 +116,24 @@
 - いいね31・コメント0（FEED）＼皮膚科専門医によるニキビ外来でニキビのお悩みを解決しませんか？／ … https://www.instagram.com/p/DdtTbaODee6/
 - いいね23・コメント0（FEED）＼小顔になりたい！！貴方にはどんな施術が適している？／ … https://www.instagram.com/p/DeT7XuyADbq/
 - いいね22・コメント0（FEED）＼乾燥肌の原因って？╱ … https://www.instagram.com/p/DfW-2HOAsQD/
+
+## @umehana_kai の反応が多かった投稿
+- いいね22・コメント3（REELS）詳細は【キャプション】へ👇 … https://www.instagram.com/reel/DdI7qREPFla/
+- いいね14・コメント0（REELS）詳細は【キャプション】へ👇 … https://www.instagram.com/reel/DebHWbXhy-5/
+- いいね14・コメント0（REELS）詳細は【キャプション】へ👇 … https://www.instagram.com/reel/Dc-r4PHv4fw/
+
+## @ds_kids_family_clinic の反応が多かった投稿
+- いいね35・コメント1（REELS）当院は、2026年11月5日に開院２周年を迎えました✨ … https://www.instagram.com/reel/Df3jGp-NUDg/
+- いいね27・コメント1（REELS）11/7(土)に東郷町民会館と東郷町総合体育館前で開催された … https://www.instagram.com/reel/Df8o8A4B7x8/
+- いいね19・コメント0（FEED）🦍こころ外来のご案内🧡 … https://www.instagram.com/p/Dex98YMmFmU/
+
+## @mashiki.ent.clinic の反応が多かった投稿
+- いいね49・コメント0（FEED）令和8年熊本地震で被災された皆様に、心よりお見舞い申し上げます … https://www.instagram.com/p/DbegCBTTYUh/
+- いいね22・コメント0（FEED）～白玉美白内服セット～ … https://www.instagram.com/p/DZy3WIziDO5/
+- いいね22・コメント0（FEED）～お知らせ～ … https://www.instagram.com/p/DZXCGIeHU0m/
+
+## @hns.clinic の反応が多かった投稿
+- いいね27・コメント0（FEED）\アートメイクアーティストのご紹介/ … https://www.instagram.com/p/DcX_iQBk_so/
+- いいね18・コメント0（REELS）機械のメンテナンスや掃除など、 … https://www.instagram.com/reel/DeyLlgazqWS/
+- いいね13・コメント0（FEED）「敏感肌だけど、キレイになりたい⋯」 … https://www.instagram.com/p/DdK04uXEy9f/
 
