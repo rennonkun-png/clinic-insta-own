@@ -991,6 +991,26 @@
       "followers_at_post": 103,
       "posted_at": "2026-11-29T07:03+09:00",
       "slot": true
+    },
+    {
+      "date": "2026-11-29",
+      "id": "generated:x1122-15",
+      "category": "webmarketing",
+      "title": "来院のきっかけ欄、「ネット」ひとまとめにしていませんか",
+      "format": "reel",
+      "hook": "question",
+      "service": "web_consulting",
+      "goals": [
+        "reach",
+        "reels",
+        "followers",
+        "acquisition"
+      ],
+      "media_id": "18047655149833491",
+      "permalink": "https://www.instagram.com/reel/DgT0c2GAmpe/",
+      "followers_at_post": 103,
+      "posted_at": "2026-11-29T12:03+09:00",
+      "slot": true
     }
   ]
 }
