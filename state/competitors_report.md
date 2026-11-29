@@ -1,47 +1,47 @@
-# 競合アカウントの比較（2026-11-23 時点・最近30投稿）
+# 競合アカウントの比較（2026-11-29 時点・最近30投稿）
 
 | アカウント | フォロワー | 週の投稿数 | 平均いいね | 平均コメント | 反応率 | リールの割合 | よく投稿する時刻 |
 |---|---:|---:|---:|---:|---:|---:|---|
-| @core_nakamatsuo | 6,686 | 2.0 | 122.4 | 0.8 | 1.84% | 0% | 6時・7時 |
-| @medicalclinicdesign | 3,696 | 4.7 | 46.6 | 0.1 | 1.26% | 43% | 20時・16時 |
-| @etanaconsul | 985 | 1.6 | 14.5 | 0.5 | 1.52% | 100% | 19時・20時・18時 |
-| @saori__sns | 1,573 | 0.9 | 11.9 | 0.2 | 0.77% | 63% | 21時・20時・19時 |
-| @trcgp_for_doctors | 1,343 | 0.9 | 9.3 | 0.0 | 0.69% | 17% | 11時・12時・13時 |
-| @lets_nns | 1,873 | 1.4 | 10.3 | 0.0 | 0.55% | 13% | 20時・17時・19時 |
-| @aiko_nenne.soudan | 3,516 | 2.2 | 14.1 | 0.4 | 0.41% | 33% | 17時・12時・6時 |
-| @nao.nao.yobotto | 2,740 | 3.2 | 11.2 | 0.0 | 0.41% | 33% | 20時・19時・16時 |
-| @groovetokyo.inc | 337 | 0.7 | 11.7 | 0.1 | 3.48% | 63% | 19時・18時・20時 |
-| @shikahiroba_com | 298 | 0.3 | 3.2 | 0.0 | 1.09% | 0% | 19時・20時・15時 |
-| @kenjiueda12 | 3,691 | 18.6 | 4.1 | 0.0 | 0.11% | 70% | 14時・21時・18時 |
-| @medical.assets | 91 | 0.3 | 4.1 | 0.0 | 4.54% | 47% | 18時・16時・17時 |
-| @dental_alphazeal | 487 | 0.8 | 2.9 | 0.1 | 0.62% | 0% | 13時・17時・7時 |
-| @gc_recruiting | 368 | 0.7 | 4.2 | 0.1 | 1.18% | 3% | 19時・20時・18時 |
-| @dio_recruit_info | 559 | 0.2 | 24.4 | 0.0 | 4.36% | 3% | 10時・11時・16時 |
-| @hirahiga_orthopedic_hospital | 1,487 | 2.5 | 68.9 | 3.8 | 4.89% | 77% | 18時・20時・17時 |
-| @toru_omodani | 4,383 | 3.6 | 80.9 | 0.3 | 1.85% | 43% | 18時・19時・21時 |
-| @clinicsophia | 1,845 | 2.7 | 18.2 | 0.0 | 0.99% | 13% | 20時・21時・12時 |
+| @core_nakamatsuo | 6,711 | 2.0 | 122.9 | 0.8 | 1.84% | 0% | 6時・7時 |
+| @medicalclinicdesign | 3,716 | 6.5 | 34.3 | 0.0 | 0.92% | 47% | 20時・15時・16時 |
+| @etanaconsul | 990 | 1.6 | 14.2 | 0.5 | 1.48% | 100% | 19時・20時・18時 |
+| @saori__sns | 1,634 | 0.9 | 10.3 | 0.3 | 0.64% | 70% | 21時・20時・19時 |
+| @trcgp_for_doctors | 1,352 | 0.8 | 9.3 | 0.0 | 0.69% | 17% | 11時・12時・13時 |
+| @lets_nns | 1,878 | 1.3 | 10.1 | 0.0 | 0.54% | 13% | 20時・17時・19時 |
+| @aiko_nenne.soudan | 3,524 | 2.2 | 13.7 | 0.5 | 0.4% | 33% | 17時・12時・6時 |
+| @nao.nao.yobotto | 2,746 | 3.2 | 11.9 | 0.0 | 0.43% | 33% | 20時・19時・18時 |
+| @groovetokyo.inc | 338 | 0.7 | 11.8 | 0.1 | 3.51% | 63% | 19時・18時・20時 |
+| @shikahiroba_com | 298 | 0.3 | 3.2 | 0.0 | 1.06% | 0% | 19時・20時・18時 |
+| @kenjiueda12 | 3,697 | 17.0 | 4.5 | 0.0 | 0.12% | 63% | 14時・21時・23時 |
+| @medical.assets | 92 | 0.3 | 4.1 | 0.0 | 4.49% | 47% | 18時・16時・17時 |
+| @dental_alphazeal | 486 | 0.9 | 2.7 | 0.1 | 0.58% | 0% | 13時・16時・17時 |
+| @gc_recruiting | 366 | 0.7 | 3.9 | 0.1 | 1.09% | 3% | 19時・18時・20時 |
+| @dio_recruit_info | 561 | 0.2 | 24.4 | 0.0 | 4.34% | 3% | 10時・11時・16時 |
+| @hirahiga_orthopedic_hospital | 1,495 | 2.6 | 70.7 | 4.0 | 5.0% | 77% | 18時・20時・17時 |
+| @toru_omodani | 4,395 | 3.4 | 79.4 | 0.3 | 1.81% | 43% | 18時・19時・20時 |
+| @clinicsophia | 1,844 | 2.7 | 18.1 | 0.0 | 0.98% | 10% | 20時・21時・12時 |
 
 反応率 = 1投稿あたりの（いいね＋コメント）÷ フォロワー数。保存数・再生数は、他人のアカウントでは公開されていないため比べられません。
 
 ## @core_nakamatsuo の反応が多かった投稿
-- いいね176・コメント2（FEED）歯科界ではこれまで … https://www.instagram.com/p/DcPRsyPAVwy/
+- いいね177・コメント2（FEED）歯科界ではこれまで … https://www.instagram.com/p/DcPRsyPAVwy/
 - いいね158・コメント6（FEED）約15年前、私はとにかく「レセプトの出る物件」を追いかけていました。 … https://www.instagram.com/p/DdzmCtXgVwc/
-- いいね162・コメント0（FEED）歯科開業って面白いなと思うことがあります。 … https://www.instagram.com/p/Ddhlef_E0W2/
+- いいね161・コメント0（FEED）歯科開業って面白いなと思うことがあります。 … https://www.instagram.com/p/Ddhlef_E0W2/
 
 ## @medicalclinicdesign の反応が多かった投稿
-- いいね95・コメント0（FEED）「300」とコメントでLOOK BOOKプレゼント✨ … https://www.instagram.com/p/DejYEbaFacq/
-- いいね82・コメント0（FEED）「300」とコメントでLOOK BOOKプレゼント✨ … https://www.instagram.com/p/DerGcg6CcnQ/
-- いいね79・コメント1（FEED）感染対策も、居心地も。受付と待合の実例3選 … https://www.instagram.com/p/DeZE7TvlZQQ/
+- いいね59・コメント0（FEED）契約から引き渡しまで 内装工事の流れ 5つのステップ … https://www.instagram.com/p/DfhLKTLjwFL/
+- いいね56・コメント0（REELS）「300」とコメントでLOOK BOOKプレゼント✨ … https://www.instagram.com/reel/DfW4mXjBV1L/
+- いいね55・コメント0（FEED）「300」とコメントでLOOK BOOKプレゼント✨ … https://www.instagram.com/p/DfUTL6mgfuf/
 
 ## @etanaconsul の反応が多かった投稿
 - いいね86・コメント9（REELS）今の時代、先生たちも有名な方が多いですね👀 … https://www.instagram.com/reel/Dbc_RHwS6EU/
-- いいね77・コメント2（REELS）皆さんはどう思いますか？ … https://www.instagram.com/reel/DdtVChvSze0/
-- いいね34・コメント0（REELS）看護師にも実は複数資格があるんです👀 … https://www.instagram.com/reel/DbvWdjPSCQu/
+- いいね78・コメント2（REELS）皆さんはどう思いますか？ … https://www.instagram.com/reel/DdtVChvSze0/
+- いいね35・コメント0（REELS）看護師にも実は複数資格があるんです👀 … https://www.instagram.com/reel/DbvWdjPSCQu/
 
 ## @saori__sns の反応が多かった投稿
-- いいね52・コメント0（FEED）クリニック運用は“設計が9割！”アカウントの作り方 … https://www.instagram.com/p/DWoOTsxgUWG/
+- いいね25・コメント2（REELS）売上はあるのに、 … https://www.instagram.com/reel/DdL4hmdh7B3/
 - いいね27・コメント0（FEED）今日からできる！ファン化ストーリーズ運用のコツ5選 … https://www.instagram.com/p/DW3rH2ugXJG/
-- いいね24・コメント2（REELS）売上はあるのに、 … https://www.instagram.com/reel/DdL4hmdh7B3/
+- いいね23・コメント0（REELS）飲食店のリール撮影、 … https://www.instagram.com/reel/DdOdT2gB_NV/
 
 ## @trcgp_for_doctors の反応が多かった投稿
 - いいね25・コメント0（FEED）🔥潰れそうなクリニックの特徴とは？ … https://www.instagram.com/p/DYvsausic-s/
@@ -56,7 +56,7 @@
 ## @aiko_nenne.soudan の反応が多かった投稿
 - いいね39・コメント5（FEED）金沢市窪に新しい子育てスポットがオープンしました✨コーヒーが飲める子育て広場☕️「Baby & Days」に、プレオープ … https://www.instagram.com/p/DdVzr4kk5Ct/
 - いいね32・コメント2（FEED）いま、「子どもの眠る権利」を社会に問う～『子どもの眠る権利を守る全国協議会』設立記念シンポジウムに参加するため、8月最後 … https://www.instagram.com/p/Dc26G-0kyP_/
-- いいね32・コメント0（FEED）＜医療機関のインスタ投稿前チェックガイド＞配布中🗒💡 … https://www.instagram.com/p/DcS5sktk91I/
+- いいね26・コメント0（FEED）【金沢駅すぐ！ホテルラウンジでゆったり過ごす時間🌿】 … https://www.instagram.com/p/De3p5rDEx6m/
 
 ## @nao.nao.yobotto の反応が多かった投稿
 - いいね50・コメント0（FEED）nao.nao.yobotto←他の投稿はコチラから … https://www.instagram.com/p/Dd_W3ICFGJr/
@@ -74,9 +74,9 @@
 - いいね8・コメント0（FEED）📣【完全無料】歯科開業を考える歯科医師へ📣 … https://www.instagram.com/p/DK87H4aR-St/
 
 ## @kenjiueda12 の反応が多かった投稿
+- いいね19・コメント0（FEED）今週の柔整ニュース（11/20〜11/26） … https://www.instagram.com/p/DgP5mtwjVhb/
+- いいね8・コメント0（FEED）YouTube更新 … https://www.instagram.com/p/DgKviPpE4_h/
 - いいね8・コメント0（REELS）これから整骨院を開業するなら、どんな規模・設備で始める？ … https://www.instagram.com/reel/Df4dgkrnH2O/
-- いいね7・コメント0（REELS）整骨整体院開業で成功するために、取り組みたいこと。 … https://www.instagram.com/reel/Df9nNteEZ7K/
-- いいね6・コメント0（REELS）まさか、文◯砲？！「上田さん、わたし本当に許せません」 … https://www.instagram.com/reel/DfoQg0DlJ6X/
 
 ## @medical.assets の反応が多かった投稿
 - いいね10・コメント0（REELS）＼＼淀屋橋オフィスまでの道案内🚶／／ … https://www.instagram.com/reel/DH8Ffc6xq_N/
@@ -90,8 +90,8 @@
 
 ## @gc_recruiting の反応が多かった投稿
 - いいね9・コメント1（FEED）【ゴリラクリニックの仕事がついている人】 … https://www.instagram.com/p/DUk71kREklH/
-- いいね8・コメント1（FEED）【美容看護師が行う追加のご提案とは？】 … https://www.instagram.com/p/DUQNZ22EUIb/
-- いいね9・コメント0（FEED）【美容看護師に聞く、自ら行動にうつす大切さ】 … https://www.instagram.com/p/DUImH-7knyy/
+- いいね8・コメント0（FEED）【ゴリラクリニックのチームワーク】 … https://www.instagram.com/p/DYPAb48DEf3/
+- いいね8・コメント0（FEED）【オンライン会社説明会開催！！】 … https://www.instagram.com/p/DXeSIYkk0A5/
 
 ## @dio_recruit_info の反応が多かった投稿
 - いいね52・コメント0（REELS）ディオクリニック新卒採用アカウントです☺ … https://www.instagram.com/reel/C207NADuLSS/
@@ -99,9 +99,9 @@
 - いいね43・コメント0（FEED）ディオクリニック新卒採用アカウントです😊 … https://www.instagram.com/p/Cy2Jf49h6D4/
 
 ## @hirahiga_orthopedic_hospital の反応が多かった投稿
-- いいね532・コメント54（REELS）. … https://www.instagram.com/reel/DetdgzhRjB3/
+- いいね553・コメント54（REELS）. … https://www.instagram.com/reel/DetdgzhRjB3/
 - いいね449・コメント15（REELS）. … https://www.instagram.com/reel/DdyPTxQzez_/
-- いいね185・コメント4（REELS）. … https://www.instagram.com/reel/DfHNfaoRqWm/
+- いいね197・コメント4（REELS）. … https://www.instagram.com/reel/DfHNfaoRqWm/
 
 ## @toru_omodani の反応が多かった投稿
 - いいね159・コメント3（REELS）肩鎖関節炎になった整形外科医が、自分で試して一番効いた治し方を動画でお話しました。 … https://www.instagram.com/reel/DejRNSnm_7g/
@@ -110,6 +110,6 @@
 
 ## @clinicsophia の反応が多かった投稿
 - いいね31・コメント0（FEED）＼皮膚科専門医によるニキビ外来でニキビのお悩みを解決しませんか？／ … https://www.instagram.com/p/DdtTbaODee6/
+- いいね23・コメント0（FEED）＼小顔になりたい！！貴方にはどんな施術が適している？／ … https://www.instagram.com/p/DeT7XuyADbq/
 - いいね22・コメント0（FEED）＼乾燥肌の原因って？╱ … https://www.instagram.com/p/DfW-2HOAsQD/
-- いいね22・コメント0（FEED）▼11月のご優待メニュー▼ … https://www.instagram.com/p/DfOWE2djYxK/
 
