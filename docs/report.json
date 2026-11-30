@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T02:05:29.463967+00:00",
+  "generated_at": "2026-11-30T03:03:19.662562+00:00",
   "clinic_name": "株式会社GENOVA",
   "goals": [
     "reach",
@@ -7,8 +7,8 @@
     "followers",
     "acquisition"
   ],
-  "analyzed_posts": 23,
-  "mean_score": 5.12,
+  "analyzed_posts": 44,
+  "mean_score": 4.98,
   "top": [
     {
       "date": "2026-11-16",
@@ -25,6 +25,22 @@
       "shares": 0,
       "views": 3,
       "permalink": "https://www.instagram.com/reel/DfzIWMdMOQn/"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "診療中に出られなかった電話、その患者さんはどう動く？",
+      "category": "webmarketing",
+      "format": "reel",
+      "hook": "question",
+      "service": "web_consulting",
+      "score": 13.5,
+      "reach": 139,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 155,
+      "permalink": "https://www.instagram.com/reel/DgJMqrozhPE/"
     },
     {
       "date": "2026-11-20",
@@ -49,46 +65,30 @@
       "format": "reel",
       "hook": "story",
       "service": "web_consulting",
-      "score": 11.68,
-      "reach": 118,
+      "score": 11.78,
+      "reach": 119,
       "saved": 0,
       "likes": 0,
       "comments": 0,
       "shares": 0,
-      "views": 128,
+      "views": 129,
       "permalink": "https://www.instagram.com/reel/Df_VHVNhxFh/"
     },
     {
-      "date": "2026-11-17",
-      "title": "診療時間の「19時まで」、受付の締め切りも書く",
+      "date": "2026-11-26",
+      "title": "夜10時に予約したい患者さん、その後どう動く？",
       "category": "webmarketing",
       "format": "reel",
       "hook": "question",
       "service": "web_consulting",
-      "score": 11.5,
-      "reach": 115,
+      "score": 11.65,
+      "reach": 120,
       "saved": 0,
       "likes": 0,
       "comments": 0,
       "shares": 0,
-      "views": 125,
-      "permalink": "https://www.instagram.com/reel/Df1q_sUOvCG/"
-    },
-    {
-      "date": "2026-11-21",
-      "title": "HPの「保険証をお持ちください」、いまの書き方に直す",
-      "category": "webmarketing",
-      "format": "reel",
-      "hook": "warning",
-      "service": "web_consulting",
-      "score": 10.79,
-      "reach": 109,
-      "saved": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "views": 116,
-      "permalink": "https://www.instagram.com/reel/DgAFHWrqj5C/"
+      "views": 137,
+      "permalink": "https://www.instagram.com/reel/DgLjtdPtOni/"
     }
   ],
   "bottom": [
@@ -157,20 +157,20 @@
       "permalink": "https://www.instagram.com/p/DfvIsVLGh9M/"
     },
     {
-      "date": "2026-11-15",
-      "title": "月に1回、Googleで自院名を検索して見るチェック表",
+      "date": "2026-11-24",
+      "title": "検索結果の青い題、「トップページ」だけになっていませんか",
       "category": "webmarketing",
-      "format": "carousel",
-      "hook": "howto",
+      "format": "reel",
+      "hook": "question",
       "service": "web_consulting",
-      "score": 0.3,
+      "score": 0.29,
       "reach": 3,
       "saved": 0,
       "likes": 0,
       "comments": 0,
       "shares": 0,
-      "views": 6,
-      "permalink": "https://www.instagram.com/p/DfvKRXJFy4i/"
+      "views": 4,
+      "permalink": "https://www.instagram.com/reel/DgGhDMQIHph/"
     }
   ],
   "weights": {
@@ -178,16 +178,16 @@
       "webmarketing": 1.0
     },
     "format": {
-      "reel": 1.133,
-      "carousel": 0.75,
+      "reel": 1.128,
+      "carousel": 0.625,
       "image": 1.0
     },
     "hook": {
-      "question": 1.031,
-      "number": 0.833,
-      "story": 1.5,
-      "warning": 0.8,
-      "howto": 0.75,
+      "question": 1.03,
+      "number": 0.746,
+      "story": 1.75,
+      "warning": 0.67,
+      "howto": 0.833,
       "myth": 1.0
     },
     "service_post": {
@@ -204,6 +204,11 @@
       "date": "2026-11-23",
       "followers": 103,
       "media": 33
+    },
+    {
+      "date": "2026-11-30",
+      "followers": 103,
+      "media": 53
     }
   ],
   "tips": [
