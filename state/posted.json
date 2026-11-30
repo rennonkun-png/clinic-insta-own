@@ -1031,6 +1031,26 @@
       "followers_at_post": 103,
       "posted_at": "2026-11-29T19:04+09:00",
       "slot": true
+    },
+    {
+      "date": "2026-11-30",
+      "id": "generated:w1130-1",
+      "category": "webmarketing",
+      "title": "「駐車場あり」のあとに、台数・入口・満車のときを書き足す",
+      "format": "reel",
+      "hook": "myth",
+      "service": "web_consulting",
+      "goals": [
+        "reach",
+        "reels",
+        "followers",
+        "acquisition"
+      ],
+      "media_id": "18101974277392921",
+      "permalink": "https://www.instagram.com/reel/DgXJUbOJnRK/",
+      "followers_at_post": 103,
+      "posted_at": "2026-11-30T19:03+09:00",
+      "slot": false
     }
   ]
 }
