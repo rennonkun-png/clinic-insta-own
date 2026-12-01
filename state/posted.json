@@ -1051,6 +1051,26 @@
       "followers_at_post": 103,
       "posted_at": "2026-11-30T19:03+09:00",
       "slot": false
+    },
+    {
+      "date": "2026-12-01",
+      "id": "generated:w1130-2",
+      "category": "webmarketing",
+      "title": "「何歳まで診ますか」の電話、診療案内に書く3つ",
+      "format": "carousel",
+      "hook": "number",
+      "service": "web_consulting",
+      "goals": [
+        "reach",
+        "reels",
+        "followers",
+        "acquisition"
+      ],
+      "media_id": "18164843980496661",
+      "permalink": "https://www.instagram.com/p/DgZuIcLDXqv/",
+      "followers_at_post": 103,
+      "posted_at": "2026-12-01T19:03+09:00",
+      "slot": false
     }
   ]
 }
