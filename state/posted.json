@@ -1071,6 +1071,26 @@
       "followers_at_post": 103,
       "posted_at": "2026-12-01T19:03+09:00",
       "slot": false
+    },
+    {
+      "date": "2026-12-02",
+      "id": "generated:w1130-3",
+      "category": "webmarketing",
+      "title": "HPのアクセス欄、「徒歩5分」に出口と目印と階を足す",
+      "format": "reel",
+      "hook": "question",
+      "service": "web_consulting",
+      "goals": [
+        "reach",
+        "reels",
+        "followers",
+        "acquisition"
+      ],
+      "media_id": "18100986323137130",
+      "permalink": "https://www.instagram.com/reel/DgcTDsQi-oC/",
+      "followers_at_post": 103,
+      "posted_at": "2026-12-02T19:05+09:00",
+      "slot": false
     }
   ]
 }
