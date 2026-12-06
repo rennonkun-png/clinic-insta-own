@@ -3241,5 +3241,95 @@
     }
    ]
   }
+ ],
+ "2026-12-06": [
+  {
+   "username": "core_nakamatsuo",
+   "error": "API access blocked."
+  },
+  {
+   "username": "medicalclinicdesign",
+   "error": "API access blocked."
+  },
+  {
+   "username": "etanaconsul",
+   "error": "API access blocked."
+  },
+  {
+   "username": "saori__sns",
+   "error": "API access blocked."
+  },
+  {
+   "username": "trcgp_for_doctors",
+   "error": "API access blocked."
+  },
+  {
+   "username": "lets_nns",
+   "error": "API access blocked."
+  },
+  {
+   "username": "aiko_nenne.soudan",
+   "error": "API access blocked."
+  },
+  {
+   "username": "nao.nao.yobotto",
+   "error": "API access blocked."
+  },
+  {
+   "username": "groovetokyo.inc",
+   "error": "API access blocked."
+  },
+  {
+   "username": "shikahiroba_com",
+   "error": "API access blocked."
+  },
+  {
+   "username": "kenjiueda12",
+   "error": "API access blocked."
+  },
+  {
+   "username": "medical.assets",
+   "error": "API access blocked."
+  },
+  {
+   "username": "dental_alphazeal",
+   "error": "API access blocked."
+  },
+  {
+   "username": "gc_recruiting",
+   "error": "API access blocked."
+  },
+  {
+   "username": "dio_recruit_info",
+   "error": "API access blocked."
+  },
+  {
+   "username": "hirahiga_orthopedic_hospital",
+   "error": "API access blocked."
+  },
+  {
+   "username": "toru_omodani",
+   "error": "API access blocked."
+  },
+  {
+   "username": "clinicsophia",
+   "error": "API access blocked."
+  },
+  {
+   "username": "umehana_kai",
+   "error": "API access blocked."
+  },
+  {
+   "username": "ds_kids_family_clinic",
+   "error": "API access blocked."
+  },
+  {
+   "username": "mashiki.ent.clinic",
+   "error": "API access blocked."
+  },
+  {
+   "username": "hns.clinic",
+   "error": "API access blocked."
+  }
  ]
 }
