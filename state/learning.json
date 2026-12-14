@@ -4,16 +4,16 @@
       "webmarketing": 1.0
     },
     "format": {
-      "reel": 1.125,
-      "carousel": 0.562,
+      "reel": 1.124,
+      "carousel": 0.531,
       "image": 1.0
     },
     "hook": {
       "question": 1.029,
-      "number": 0.702,
-      "story": 1.875,
-      "warning": 0.605,
-      "howto": 0.874,
+      "number": 0.68,
+      "story": 1.938,
+      "warning": 0.572,
+      "howto": 0.895,
       "myth": 1.0
     },
     "service_post": {
@@ -21,7 +21,7 @@
     }
   },
   "retired": [],
-  "updated": "2026-12-07T02:58:02.298832+00:00",
+  "updated": "2026-12-14T09:47:16.496306+00:00",
   "follower_history": [
     {
       "date": "2026-11-16",
