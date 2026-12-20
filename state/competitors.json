@@ -3489,5 +3489,39 @@
    "username": "nao.nao.yobotto",
    "error": "API access blocked."
   }
+ ],
+ "2026-12-20": [
+  {
+   "username": "core_nakamatsuo",
+   "error": "API access blocked."
+  },
+  {
+   "username": "medicalclinicdesign",
+   "error": "API access blocked."
+  },
+  {
+   "username": "etanaconsul",
+   "error": "API access blocked."
+  },
+  {
+   "username": "saori__sns",
+   "error": "API access blocked."
+  },
+  {
+   "username": "trcgp_for_doctors",
+   "error": "API access blocked."
+  },
+  {
+   "username": "lets_nns",
+   "error": "API access blocked."
+  },
+  {
+   "username": "aiko_nenne.soudan",
+   "error": "API access blocked."
+  },
+  {
+   "username": "nao.nao.yobotto",
+   "error": "API access blocked."
+  }
  ]
 }
