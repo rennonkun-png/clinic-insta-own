@@ -1,9 +1,10 @@
-name: 最新の数字（5分おき）
+name: 最新の数字（呼び出しは5分おき・Instagram に聞くのは30分おき）
 
 on:
   schedule:
-    # 5分おき（GitHub の混み具合で少し遅れることがある）。毎時 0分台・30分台は全投稿、それ以外は直近3本だけ
-    - cron: "*/5 * * * *"
+    # 2026-12-21: Meta に開発者アカウントを「不審なアクティビティ」で止められた（12/2〜12/21）ため、
+    # Instagram に聞くのは毎時 0分台・30分台だけにした（1日 288回 → 48回）。呼び出し自体は Cloudflare から5分おきのまま
+    - cron: "*/30 * * * *"
   workflow_dispatch:
     inputs:
       all:
@@ -39,10 +40,19 @@ jobs:
           echo "$r"
           if [ "${r%% *}" = "yes" ]; then gh workflow run daily-post.yml --ref main -f slot=true -f format=reel; fi
 
+      # Instagram に聞くのは毎時 0〜4分・30〜34分に始まった回だけ（手で「全投稿を取り直す」を選んだときは必ず聞く）
+      - name: 今回 Instagram に聞くか決める
+        id: gate
+        run: |
+          M=$(date -u +%M)
+          if [ "${{ inputs.all }}" = "true" ] || [ $((10#$M % 30)) -lt 5 ]; then echo "go=yes" >> "$GITHUB_OUTPUT"; else echo "go=no" >> "$GITHUB_OUTPUT"; echo "30分おきの回ではないので、今回は聞かない"; fi
+
       - run: pip install -q requests
+        if: steps.gate.outputs.go == 'yes'
 
       # 最新の数字は、分析リポジトリの live ブランチに1つだけ置く（履歴は残さない。サイトの作り直しも起きない）
       - name: 前回の最新の数字を取り出す
+        if: steps.gate.outputs.go == 'yes'
         uses: actions/checkout@v4
         continue-on-error: true
         with:
@@ -52,17 +62,17 @@ jobs:
           path: live_repo
 
       - name: 最新の数字を取る
+        if: steps.gate.outputs.go == 'yes'
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: |
           mkdir -p live_out
           [ -f live_repo/live.json ] && cp live_repo/live.json live_out/ || true
-          M=$(date -u +%M)
-          if [ "${{ inputs.all }}" = "true" ] || [ $((10#$M % 30)) -lt 5 ]; then ALL="--all"; else ALL=""; fi
-          python scripts/live.py --out live_out/live.json --recent 3 $ALL
+          python scripts/live.py --out live_out/live.json --recent 3 --all
 
       - name: 分析リポジトリの live ブランチに置く
+        if: steps.gate.outputs.go == 'yes'
         env:
           REPO: ${{ vars.ANALYTICS_REPO }}
         run: |
