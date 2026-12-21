@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:47:16.496342+00:00",
+  "generated_at": "2026-12-21T00:51:36.019339+00:00",
   "clinic_name": "株式会社GENOVA",
   "goals": [
     "reach",
@@ -178,16 +178,16 @@
       "webmarketing": 1.0
     },
     "format": {
-      "reel": 1.124,
-      "carousel": 0.531,
+      "reel": 1.123,
+      "carousel": 0.516,
       "image": 1.0
     },
     "hook": {
       "question": 1.029,
-      "number": 0.68,
-      "story": 1.938,
-      "warning": 0.572,
-      "howto": 0.895,
+      "number": 0.669,
+      "story": 1.969,
+      "warning": 0.556,
+      "howto": 0.905,
       "myth": 1.0
     },
     "service_post": {
