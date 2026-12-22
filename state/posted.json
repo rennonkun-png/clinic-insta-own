@@ -1091,6 +1091,26 @@
       "followers_at_post": 103,
       "posted_at": "2026-12-02T19:05+09:00",
       "slot": false
+    },
+    {
+      "date": "2026-12-22",
+      "id": "generated:w1207-2",
+      "category": "webmarketing",
+      "title": "「この薬局へ」と1軒を勧めるのは親切？院外処方のHPには、この一文を",
+      "format": "carousel",
+      "hook": "myth",
+      "service": "web_consulting",
+      "goals": [
+        "reach",
+        "reels",
+        "followers",
+        "acquisition"
+      ],
+      "media_id": "18355639474280752",
+      "permalink": "https://www.instagram.com/p/DhPyzSiml6q/",
+      "followers_at_post": 105,
+      "posted_at": "2026-12-22T19:03+09:00",
+      "slot": false
     }
   ]
 }
