@@ -1131,6 +1131,26 @@
       "followers_at_post": 105,
       "posted_at": "2026-12-23T19:05+09:00",
       "slot": false
+    },
+    {
+      "date": "2026-12-24",
+      "id": "generated:w1207-4",
+      "category": "webmarketing",
+      "title": "「入ってよいかは、付き添いの方が聞いてくれる」。聞けずに外で待つ人がいる",
+      "format": "carousel",
+      "hook": "myth",
+      "service": "web_consulting",
+      "goals": [
+        "reach",
+        "reels",
+        "followers",
+        "acquisition"
+      ],
+      "media_id": "18003819474114397",
+      "permalink": "https://www.instagram.com/p/DhU8dsxD7Wl/",
+      "followers_at_post": 105,
+      "posted_at": "2026-12-24T19:03+09:00",
+      "slot": false
     }
   ]
 }
