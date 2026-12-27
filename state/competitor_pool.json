@@ -5,57 +5,57 @@
    "username": "groovetokyo.inc",
    "added": "2026-11-16",
    "reason": "歯科医院の開業・運営支援。歯科スタッフ向け接遇セミナーの報告リールなど、歯科向けの支援系で反応率3.4%",
-   "status": "unreadable",
+   "status": "active",
    "checked": "2026-12-07",
-   "note": "12/6 は Instagram 側の「API access blocked」で全部読めなかっただけ。active に戻した（2026-12-07）"
+   "note": "2026-12-28 読めることを確かめて戻した（12月の「読めない」は Instagram 側の停止のため）"
   },
   {
    "username": "shikahiroba_com",
    "added": "2026-11-16",
    "reason": "歯科開業情報サイト。「歯科医院開業のリアル」「完全無料」など開業を考える歯科医師向けの切り口",
-   "status": "unreadable",
+   "status": "retired",
    "checked": "2026-12-07",
-   "note": "12/6 は Instagram 側の「API access blocked」で全部読めなかっただけ。active に戻した（2026-12-07）"
+   "note": "2026-12-28 読めたが、反応率0.14%と低いため外した（active を15個以内に保つ）"
   },
   {
    "username": "kenjiueda12",
    "added": "2026-11-16",
    "reason": "開業支援の担当者個人。週22投稿と投稿量が多く、開業インタビューのリールを出している（フォロワー3,693）",
-   "status": "unreadable",
+   "status": "retired",
    "checked": "2026-12-07",
-   "note": "12/6 は Instagram 側の「API access blocked」で全部読めなかっただけ。active に戻した（2026-12-07）"
+   "note": "2026-12-28 読めたが、反応率0.13%と低いため外した（active を15個以内に保つ）"
   },
   {
    "username": "medical.assets",
    "added": "2026-11-16",
    "reason": "医療向け税理士法人。道案内・外回りの1日などのリールで中の人を見せる運用（反応率4.5%）",
-   "status": "unreadable",
+   "status": "retired",
    "checked": "2026-12-07",
-   "note": "12/6 は Instagram 側の「API access blocked」で全部読めなかっただけ。active に戻した（2026-12-07）"
+   "note": "2026-12-28 読めたが、週0.3本で投稿が少ないため外した（active を15個以内に保つ）"
   },
   {
    "username": "dental_alphazeal",
    "added": "2026-11-16",
    "reason": "歯科開業の内覧会。歯科医院への訪問・院長紹介の投稿で、開業系の別の切り口",
-   "status": "unreadable",
+   "status": "retired",
    "checked": "2026-12-07",
-   "note": "12/6 は Instagram 側の「API access blocked」で全部読めなかっただけ。active に戻した（2026-12-07）"
+   "note": "2026-12-28 読めたが、反応率0.31%・週0.9本ため外した（active を15個以内に保つ）"
   },
   {
    "username": "gc_recruiting",
    "added": "2026-11-16",
    "reason": "クリニック採用の公式。「1日の流れ」「仕事がついている人」など職種紹介型のカルーセル",
-   "status": "unreadable",
+   "status": "retired",
    "checked": "2026-12-07",
-   "note": "12/6 は Instagram 側の「API access blocked」で全部読めなかっただけ。active に戻した（2026-12-07）"
+   "note": "2026-12-28 読めたが、週0.7本・反応率0.93%ため外した（active を15個以内に保つ）"
   },
   {
    "username": "dio_recruit_info",
    "added": "2026-11-16",
    "reason": "クリニック新卒採用の公式。平均いいね24.5、反応率4.4%と採用系で反応が高い",
-   "status": "unreadable",
+   "status": "retired",
    "checked": "2026-12-07",
-   "note": "12/6 は Instagram 側の「API access blocked」で全部読めなかっただけ。active に戻した（2026-12-07）"
+   "note": "2026-12-28 読めたが、週0.2本で投稿が少ないため外した（active を15個以内に保つ）"
   },
   {
    "username": "reamer_medical",
@@ -73,25 +73,25 @@
    "username": "hirahiga_orthopedic_hospital",
    "added": "2026-11-23",
    "reason": "整形外科の医院公式。リール77%・反応率4.89%。番号つき一覧で1つずつ答えるリールが伸びている",
-   "status": "unreadable",
+   "status": "active",
    "checked": "2026-12-07",
-   "note": "12/6 は Instagram 側の「API access blocked」で全部読めなかっただけ。active に戻した（2026-12-07）"
+   "note": "2026-12-28 読めることを確かめて戻した（12月の「読めない」は Instagram 側の停止のため）"
   },
   {
    "username": "toru_omodani",
    "added": "2026-11-23",
    "reason": "整形外科医の個人。上の帯に題を固定し字幕を短く替えるリール（反応率1.85%、週3.6本）",
-   "status": "unreadable",
+   "status": "active",
    "checked": "2026-12-07",
-   "note": "12/6 は Instagram 側の「API access blocked」で全部読めなかっただけ。active に戻した（2026-12-07）"
+   "note": "2026-12-28 読めることを確かめて戻した（12月の「読めない」は Instagram 側の停止のため）"
   },
   {
    "username": "clinicsophia",
    "added": "2026-11-23",
    "reason": "美容皮膚科の医院公式。悩み別の外来案内を週2〜3本（反応率0.99%）。医科の医院公式の比較用",
-   "status": "unreadable",
+   "status": "active",
    "checked": "2026-12-07",
-   "note": "12/6 は Instagram 側の「API access blocked」で全部読めなかっただけ。active に戻した（2026-12-07）"
+   "note": "2026-12-28 読めることを確かめて戻した（12月の「読めない」は Instagram 側の停止のため）"
   },
   {
    "username": "kaorukohappyclinic",
@@ -115,33 +115,33 @@
    "username": "umehana_kai",
    "added": "2026-11-30",
    "reason": "耳鼻科・小児科・心療内科の医療法人公式。リール90%・週2.5本（反応率0.53%）。診療科の多い法人の発信の比較用",
-   "status": "unreadable",
+   "status": "active",
    "checked": "2026-12-07",
-   "note": "12/6 は Instagram 側の「API access blocked」で全部読めなかっただけ。active に戻した（2026-12-07）"
+   "note": "2026-12-28 読めることを確かめて戻した（12月の「読めない」は Instagram 側の停止のため）"
   },
   {
    "username": "ds_kids_family_clinic",
    "added": "2026-11-30",
    "reason": "小児科・内科・皮膚科の医院公式。週2.4本・反応率0.9%。開院2周年・地域行事のリールが伸びている",
-   "status": "unreadable",
+   "status": "active",
    "checked": "2026-12-07",
-   "note": "12/6 は Instagram 側の「API access blocked」で全部読めなかっただけ。active に戻した（2026-12-07）"
+   "note": "2026-12-28 読めることを確かめて戻した（12月の「読めない」は Instagram 側の停止のため）"
   },
   {
    "username": "mashiki.ent.clinic",
    "added": "2026-11-30",
    "reason": "耳鼻科・小児科の医院公式。反応率1.84%。お知らせ・休診の案内が反応を取っている",
-   "status": "unreadable",
+   "status": "active",
    "checked": "2026-12-07",
-   "note": "12/6 は Instagram 側の「API access blocked」で全部読めなかっただけ。active に戻した（2026-12-07）"
+   "note": "2026-12-28 読めることを確かめて戻した（12月の「読めない」は Instagram 側の停止のため）"
   },
   {
    "username": "hns.clinic",
    "added": "2026-11-30",
    "reason": "美容皮膚科の医院公式（フォロワー2,141）。院内の掃除・機械の手入れのリールなど裏側を見せる投稿",
-   "status": "unreadable",
+   "status": "active",
    "checked": "2026-12-07",
-   "note": "12/6 は Instagram 側の「API access blocked」で全部読めなかっただけ。active に戻した（2026-12-07）"
+   "note": "2026-12-28 読めることを確かめて戻した（12月の「読めない」は Instagram 側の停止のため）"
   },
   {
    "username": "ariakeminna_official",
@@ -160,6 +160,54 @@
    "added": "2026-11-30",
    "reason": "読めたが週0.5本で投稿が少ないため入れない",
    "status": "retired"
+  },
+  {
+   "username": "kettou_ojisan",
+   "added": "2026-12-28",
+   "reason": "内科（糖尿病）の医師の発信。フォロワー12.5万、週2.8本。「〜と思っていませんか」「〜すれば下がる？」と思い込みを問う1枚目の画像投稿がいいね1,000超",
+   "status": "active"
+  },
+  {
+   "username": "nakashimaganka",
+   "added": "2026-12-28",
+   "reason": "眼科の医院公式（金沢）。フォロワー863で反応率3.85%。スタッフが名乗って書く院内の取り組み（環境整備チームなど）の投稿が反応を取っている",
+   "status": "active"
+  },
+  {
+   "username": "ishikawaclinic",
+   "added": "2026-12-28",
+   "reason": "内科の医院公式。反応率2.37%。「お盆前の最終診療日です」など診療日のお知らせが一番反応が多い",
+   "status": "active"
+  },
+  {
+   "username": "cs_eye_clinic",
+   "added": "2026-12-28",
+   "reason": "眼科（小児眼科・斜視）の医院公式。反応率2.45%。ご報告・お知らせの投稿が上位。週0.9本と少なめなので次回見直す",
+   "status": "active"
+  },
+  {
+   "username": "tsujimoto_ganka_clinic",
+   "added": "2026-12-28",
+   "reason": "読めたが週0.6本・フォロワー218で投稿が少ないため入れない",
+   "status": "retired"
+  },
+  {
+   "username": "tomita.nclinic",
+   "added": "2026-12-28",
+   "reason": "内科の医院公式の候補だったが、Instagramから読めなかった（Invalid user id）",
+   "status": "unreadable"
+  },
+  {
+   "username": "yagi.clinic",
+   "added": "2026-12-28",
+   "reason": "内科の医院公式の候補だったが、Instagramから読めなかった（Invalid user id）",
+   "status": "unreadable"
+  },
+  {
+   "username": "gorilla.clinic",
+   "added": "2026-12-28",
+   "reason": "院内を見せるリールの事例として候補だったが、Instagramから読めなかった（Invalid user id）",
+   "status": "unreadable"
   }
  ]
 }
