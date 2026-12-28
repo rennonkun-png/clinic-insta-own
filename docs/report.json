@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:51:36.019339+00:00",
+  "generated_at": "2026-12-28T01:51:17.663132+00:00",
   "clinic_name": "株式会社GENOVA",
   "goals": [
     "reach",
@@ -7,8 +7,8 @@
     "followers",
     "acquisition"
   ],
-  "analyzed_posts": 44,
-  "mean_score": 4.98,
+  "analyzed_posts": 55,
+  "mean_score": 4.54,
   "top": [
     {
       "date": "2026-11-16",
@@ -33,13 +33,13 @@
       "format": "reel",
       "hook": "question",
       "service": "web_consulting",
-      "score": 13.5,
-      "reach": 139,
+      "score": 13.59,
+      "reach": 140,
       "saved": 0,
       "likes": 0,
       "comments": 0,
       "shares": 0,
-      "views": 155,
+      "views": 157,
       "permalink": "https://www.instagram.com/reel/DgJMqrozhPE/"
     },
     {
@@ -93,6 +93,38 @@
   ],
   "bottom": [
     {
+      "date": "2026-12-22",
+      "title": "「この薬局へ」と1軒を勧めるのは親切？院外処方のHPには、この一文を",
+      "category": "webmarketing",
+      "format": "carousel",
+      "hook": "myth",
+      "service": "web_consulting",
+      "score": 0.1,
+      "reach": 1,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 2,
+      "permalink": "https://www.instagram.com/p/DhPyzSiml6q/"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "「何歳まで診ますか」の電話、診療案内に書く3つ",
+      "category": "webmarketing",
+      "format": "carousel",
+      "hook": "number",
+      "service": "web_consulting",
+      "score": 0.19,
+      "reach": 2,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 4,
+      "permalink": "https://www.instagram.com/p/DgZuIcLDXqv/"
+    },
+    {
       "date": "2026-11-15",
       "title": "広告を足す前に、見つかったあとの3か所を直す",
       "category": "webmarketing",
@@ -139,38 +171,6 @@
       "shares": 0,
       "views": 6,
       "permalink": "https://www.instagram.com/p/DfvJ_4Sms6t/"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "「HPは業者に任せてるから」のあとに、よく起きること",
-      "category": "webmarketing",
-      "format": "carousel",
-      "hook": "story",
-      "service": "web_consulting",
-      "score": 0.2,
-      "reach": 2,
-      "saved": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "views": 3,
-      "permalink": "https://www.instagram.com/p/DfvIsVLGh9M/"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "検索結果の青い題、「トップページ」だけになっていませんか",
-      "category": "webmarketing",
-      "format": "reel",
-      "hook": "question",
-      "service": "web_consulting",
-      "score": 0.29,
-      "reach": 3,
-      "saved": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "views": 4,
-      "permalink": "https://www.instagram.com/reel/DgGhDMQIHph/"
     }
   ],
   "weights": {
@@ -178,17 +178,17 @@
       "webmarketing": 1.0
     },
     "format": {
-      "reel": 1.123,
-      "carousel": 0.516,
+      "reel": 1.142,
+      "carousel": 0.508,
       "image": 1.0
     },
     "hook": {
-      "question": 1.029,
-      "number": 0.669,
-      "story": 1.969,
-      "warning": 0.556,
-      "howto": 0.905,
-      "myth": 1.0
+      "question": 1.025,
+      "number": 0.658,
+      "story": 1.985,
+      "warning": 0.577,
+      "howto": 0.955,
+      "myth": 0.75
     },
     "service_post": {
       "yes": 1.0
@@ -209,12 +209,17 @@
       "date": "2026-11-30",
       "followers": 103,
       "media": 53
+    },
+    {
+      "date": "2026-12-28",
+      "followers": 105,
+      "media": 63
     }
   ],
   "tips": [
     "いちばん反応が良い形式は「リール」です。今後この形式を優先します。",
     "切り口は「story」型（question=問いかけ / number=数字 / warning=注意喚起 / howto=手順 / myth=誤解）が効いています。",
-    "フォロワーは 2026-11-16 から +3 人です。"
+    "フォロワーは 2026-11-16 から +5 人です。"
   ],
   "retired_count": 0
 }
