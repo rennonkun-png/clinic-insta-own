@@ -1251,6 +1251,26 @@
       "followers_at_post": 105,
       "posted_at": "2026-12-29T19:04+09:00",
       "slot": false
+    },
+    {
+      "date": "2026-12-30",
+      "id": "generated:x1226-5",
+      "category": "webmarketing",
+      "title": "せきが止まらない夜、その方は検索窓に何と入れる？",
+      "format": "reel",
+      "hook": "question",
+      "service": "web_consulting",
+      "goals": [
+        "reach",
+        "reels",
+        "followers",
+        "acquisition"
+      ],
+      "media_id": "17928783120223143",
+      "permalink": "https://www.instagram.com/reel/DhkZRhbhS55/",
+      "followers_at_post": 105,
+      "posted_at": "2026-12-30T19:05+09:00",
+      "slot": false
     }
   ]
 }
