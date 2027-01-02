@@ -310,6 +310,33 @@
     "date": "2026-12-27"
   },
   {
+    "id": "ai0102-1",
+    "date": "2027-01-08",
+    "category": "webmarketing",
+    "format": "reel",
+    "exp": true,
+    "service": "web_consulting",
+    "test": "AIの映像の4本目（夜に子どもが歯が痛い）。週2〜3本まぜる2本目",
+    "title": "夜9時、子どもが「歯が痛い」。親はどう医院を選ぶ？",
+    "hook": "question",
+    "video_file": "assets/ready/ai0102-1.mp4",
+    "cover_file": "assets/ready/ai0102-1_cover.jpg",
+    "body": [
+      "子どもの歯が痛いとき、親は夜のうちにスマホで歯医者を探します。検索に並ぶ医院はどこも同じに見えて、決め手がないと迷ったまま朝を迎えます。",
+      "子ども用の待合の写真があると、連れて行ったときの様子が思い浮かぶ",
+      "初めての日の流れ（受付、問診、どこまで診るか、かかる時間）が書いてあると、親が子どもに先に説明できる",
+      "夜に決めた方は、翌朝いちばんに電話や予約をすることがある"
+    ],
+    "caption_extra": "※ この動画の映像はAIで作成しています。場面は説明のための例です。",
+    "cta": "子どもを連れてくる親の目線で、HPに待合の写真と「初めての日の流れ」が載っているか、見直してみてください",
+    "hashtags": [
+      "#小児歯科",
+      "#医院運営",
+      "#ホームページ"
+    ],
+    "design": "photo"
+  },
+  {
     "id": "x1226-3",
     "category": "webmarketing",
     "format": "reel",
@@ -9434,7 +9461,6 @@
   },
   {
     "id": "w1130-5",
-    "date": "2027-01-08",
     "category": "webmarketing",
     "format": "reel",
     "service": "web_consulting",
